@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi there, I'm Younes 👋
 
-<!--
-**Younes115/Younes115** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Backend Engineer focused on building highly scalable, reliable, and testable server-side systems. I specialize in crafting clean architectures, optimizing databases, and enforcing robust security structures.
 
-Here are some ideas to get you started:
+#### 🛠️ Core Technologies & Tools
+* **Backend:** Node.js, AdonisJS, Express.js, TypeScript
+* **Databases:** PostgreSQL, MySQL, MongoDB, Lucid ORM
+* **Architecture & Testing:** RESTful APIs, RBAC, Thin Controllers, Automated Integration Testing (Japa, AAA Pattern)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🚀 What I'm Currently Working On
+* Architecting enterprise-level backend solutions and optimizing complex database queries.
+* Exploring AI-Backend integration (RAG, Structured Outputs) to bridge the gap between data and intelligent agents.
+
+#### 📫 Let's Connect
+* LinkedIn:https://www.linkedin.com/in/younes-aiman-93b005249/
+* Email: y01094779205@gmail.com
